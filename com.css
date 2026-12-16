@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+@font-face {font-family: 'GangwonEducationHyunokSam';src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2201-2@1.0/GangwonEduHyeonokT_OTFMediumA.woff') format('woff');}
+@font-face {font-family: 'A2z';src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2601-6@1.0/에이투지체-1Thin.woff2') format('woff2');}
+
+*{position: relative;padding: 0;margin: 0;}
+img{display: block;}
+html{scroll-behavior: smooth;}
+body {
+    min-width: 1440px;
+    overflow-x: auto; 
+}
+a{
+    display: inline-flex;
+    color: inherit;
+    text-decoration: none;
+}
+li{list-style: none;}
+.section{border: 0px solid red;}
+h1{font-size: 140px;font-weight: 400;opacity: 0.9;}
+h1 b{font-weight: 800;}
+h2{font-size: 90px;font-weight: 100;color: #313131;}
+h3{font-size: 40px;font-weight: 100;color: #313131;}
+h4{font-size: 24px;font-weight: 100;color: #313131;}
+h5{font-size: 18px;font-weight: 400;color: #313131;}
+p{font-size: 14px;line-height: 24px;color: #313131;}
+/*
+    font-family: "Indie Flower", cursive;
+    font-family: 'GangwonEducationHyunokSam', sans-serif;
+    font-family: 'A2z', sans-serif;
+*/
+
+.fp-watermark{display: none;}
+
+/*섹션 배경*/
+.section{
+    background-image: url(소재/bg01.png);
+    background-size: cover;
+    background-repeat: no-repeat; 
+    width: 100%;
+    height: 100vh;
+}
+.section .bg{
+    position: absolute;top: 98px;left: 0;z-index: 0;
+    background-color: #fff;
+    width: 100%;
+    height: 100vb;
+}
+.section .name{
+    font-size: 40px;
+    position: absolute;top: 10px;right: 30px;
+    color: #866F45;
+    opacity: 0.7;
+    mix-blend-mode: multiply;
+    font-family: "Indie Flower", cursive;
+}
+
+
+/*탑버튼*/
+
+.top-btn {
+  width: 50px;
+  height: 70px;
+  position: fixed;
+  right: 20px;
+  bottom: 30px;
+  z-index: 100;
+  display: block; 
+}
+
+.top-btn img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 80%;
+  height: 80%;
+  object-fit: contain; 
+  transition: opacity 0.2s ease;
+}
+
+.top-btn .off {
+  opacity: 1;
+}
+.top-btn .on {
+  opacity: 0;
+}
+
+.top-btn:hover .off {
+  opacity: 0;
+}
+.top-btn:hover .on {
+  opacity: 1;
+}
+
