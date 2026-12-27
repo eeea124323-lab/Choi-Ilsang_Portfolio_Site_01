@@ -1,106 +1,80 @@
-.section1 .folder-tab{
+.section1 {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.section1 .main-bg {
     position: absolute;
-    top: 20px; 
-    left: 40%;    
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.section1 .main-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+
     display: flex;
-    z-index: 0;  
-}
-.section1 .tab{
-    width: 110px;
-    height: 60px;
-    margin-left: -60px;
-    border-radius: 0 30px 0 0; 
-    box-shadow: -2px 0 5px rgba(0, 0, 0, 0.15); 
-    text-decoration: none;
-    color: transparent; 
-}
-
-.tab1  { background-color: #FF7262; z-index: 6; }
-.tab2  { background-color: #FFFCA8; z-index: 5; }
-.tab3  { background-color: #ACE9EE; z-index: 4; }
-
-.section1 .tabline{
-    position: absolute;top: 70px;z-index: 1;
-    background-color: #FF7262;
-    width: 100%;
-    height: 40px;
-}
-.section1 img{
-    width: 95%;height: 912px;z-index: 2;
-}
-.section2 .tabline{
-    position: absolute;top: 99px;z-index: 1;
-    background-color: #F3F3F3;
-    width: 100%;
-    height: 44px;
-}
-.section1 .clip01{
-    position: absolute;top: 150px;right: 97px;z-index: 100;
-    transform: rotate(20deg);
-    width: 100px;
-    height: 190px;
-}
-.section1 .clip02{
-    position: absolute;top: 250px;right: 75px;z-index: 100;
-    transform: rotate(0deg);
-    width: 100px;
-    height: 190px;
-}
-.section1 h1{
-    font-family: "Indie Flower", cursive;
-    position: absolute; top: 0;left: 100px;z-index: 100;
-    color: #977433;
-    font-size: calc(100cqw * (140 / 1920));
-    opacity: 0.7;
-    mix-blend-mode: multiply;
-}
-.section1 h3{
-    font-family: 'GangwonEducationHyunokSam', sans-serif;
-    position: absolute; bottom: 40px;right: 170px;z-index: 100;
-    color: #977433;
-    font-size: calc(100cqw * (95 / 1920));
-    opacity: 0.7;
-    mix-blend-mode: multiply;
-}
-.section1 .title-box{
-    position: absolute;top: 40%;left: 32%;z-index: 100;
+    flex-direction: column;
     align-items: center;
-    background-color: #fff;
-    width: 29%;
-    border-radius: 15px;
-}
-.section1 .title-box h2{
-    color: #383838;
-    border: 3px solid #FF9D9D;
-    border-radius: 15px;
-    width: 90%;
-    height: 90%;
-    font-family: 'GangwonEducationHyunokSam', sans-serif;
     text-align: center;
-    margin: 10px auto;
-    margin-top: 15px;
-    padding-top: 20px;
-    font-size: calc(100cqw * (90 / 1920));
 }
-.section1 p{
-    font-family: "Indie Flower", cursive;
-    position: absolute; bottom: 70px;left: 100px;
-    color: #977433;
-    font-size: calc(100cqw * (25 / 1920));
-    font-weight: 500;
-    opacity: 0.7;
-    mix-blend-mode: multiply;
+
+.section1 .author-name {
+    font-family: 'A2z', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: #313131;
+    margin-bottom: 12px;
+    bottom: -260px;
+}
+
+.section1 .main-title {
+    font-family: 'A2z8', sans-serif;
+    font-size: 120px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    color: #222222;
+    margin-bottom: 28px;
+}
+
+.section1 .badge-group {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.section1 .badge {
+    font-family: 'A2z', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #ffffff;
+    background-color: #222222;
+    padding: 12px 32px;
+    border-radius: 50px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
 }
 /*메인 끝---------------------*/
 
 
 
 /*섹션2 소개부분 시작---------------*/
+/*카테고리탭*/
 .section2 .tab{
-    font-family: 'GangwonEducationHyunokSam', sans-serif;
-    font-size: 25px;
-    font-weight: 400;
-    color: #313131;
+    font-family: 'A2z', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    color: #ffffff;
 }
 
 .section2 .tabline {
@@ -109,14 +83,14 @@
     left: 0;
     width: 100%;
     height: 40px;
-    background-color: #FF7262;
+    background-color: #313131;
     z-index: 999;
 }
 
 .section2 .folder-tab {
     position: absolute;
     top: -20px;
-    left: 0;
+    left: 33%;
     height: 98px;
     display: flex;
     align-items: flex-end;
@@ -125,16 +99,17 @@
 
 .section2 .folder-tab .tab {
     position: relative;
+    width: 170px;
     height: 60px;
     padding: 0 38px 0 46px;
     display: flex;
     align-items: center;
     justify-content: center;
     
-    border-radius: 22px 22px 0 0;
+    border-radius: 10px 10px 0 0;
     border-bottom: none;
     
-    color: #333;
+    color: #ffffff;
     text-decoration: none;
     white-space: nowrap;
     
@@ -147,9 +122,9 @@
     padding-left: 38px;
 }
 
-.section2 .folder-tab .tab1 { background-color: #FF7262; z-index: 6; }
-.section2 .folder-tab .tab2 { background-color: #FFFCA8; z-index: 5; } 
-.section2 .folder-tab .tab3 { background-color: #ACE9EE; z-index: 4; }
+.section2 .folder-tab .tab1 { background-color: #313131; z-index: 6; }
+.section2 .folder-tab .tab2 { background-color: #4A4A4A; z-index: 5; } 
+.section2 .folder-tab .tab3 { background-color: #656565; z-index: 4; }
 
 /*  마우스 호버  */
 .section2 .folder-tab .tab:hover {
@@ -164,18 +139,17 @@
 /*  내용  */
 .section2 .container {
     position: absolute;
-    top: 70px; 
+    top: 110px;
     left: 100px;
     right: 100px;
-    height: 846px; 
+    height: 834px;
     z-index: 10;
 
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
-    align-items: flex-start;
-    padding: 70px 0;
-    gap: 20px;
+    align-items: flex-start; /* stretch 대신 flex-start로 변경하여 각 카드 내용 높이에 딱 맞춤 */
+    padding: 50px 0;
+    gap: 24px;
 
     color: #313131;
     box-sizing: border-box;
@@ -185,202 +159,193 @@
     background-color: #f4f4f4;
     border: 1px solid #d9d9d9;
     border-radius: 6px;
-    padding: 30px 24px;
+    padding: 28px 24px;
     box-sizing: border-box;
 }
 
-.section2 .col-1 { 
-    order: 1;
-    flex: 1.15; 
-}
-.section2 .col-2 { 
-    order: 4;
-    flex: 1.2; 
-}
-.section2 .col-3 { 
-    order: 3;
-    flex: 1.5; 
-    height: 730px;
+/* 1열: 기본 정보 카드 */
+.section2 .col-1 {
+    width: 340px;
+    flex-shrink: 0;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-}
-.section2 .col-4 { 
-    order: 2;
-    flex: 1.4; 
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 20px;
 }
 
-.section2 .label {
-    color: #555;
-    min-width: 66px;
+/* 2열: 사용툴 카드 (시안처럼 1열 바로 우측에 넓게 배치) */
+.section2 .col-2 {
+    width: 1000px;
     flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 우측 여백 영역 (추후 3·4열 카드 추가 시 활용) */
+.section2 .col-right-space {
+    flex: 1;
+}
+
+/* 텍스트 공통 */
+.section2 .container p {
+    font-family: 'A2z', sans-serif;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #313131;
+    font-weight: 700;
+}
+
+.section2 .container h5 {
+    font-family: 'A2z', sans-serif;
+    font-size: 13.5px;
+    font-weight: 800;
+    color: #313131;
+}
+
+/* 1열 내부 그룹 (라벨 위, 흰색 박스 아래) */
+.section2 .info-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
 }
 
 .section2 .value-box {
-    background-color: #fff;
-    border-radius: 8px;
-    padding: 15px 18px;
-    flex: 1;
-    font-size: 13px;
-    font-weight: 500;
-    line-height: 1.55;
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 12px 16px;
 }
 
-/* 텍스트 */
+/* 2열 사용툴 및 10px 슬림 게이지 바 */
+.section2 .container {
+    position: absolute;
+    top: 110px;
+    left: 100px;
+    right: 100px;
+    height: 700px;
+    z-index: 10;
+
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+    padding: 50px 0;
+    gap: 24px;
+
+    color: #313131;
+    box-sizing: border-box;
+}
+
+.section2 .card {
+    background-color: #f4f4f4;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+    padding: 28px 24px;
+    box-sizing: border-box;
+}
+
+/* 1열: 기본 정보 카드 */
+.section2 .col-1 {
+    height: fit-content;
+    flex: 0.8;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start; 
+    gap: 20px
+}
+
+/* 2열: 사용툴 카드 (중앙 배치) */
+.section2 .col-2 {
+    flex: 1.55;
+    display: flex;
+    flex-direction: column;
+}
+
+/* 3열: 신규 시안 카드 (희망 직무, 경력, 자격증, 교육사항) */
+.section2 .col-3 {
+    height: fit-content;
+    flex: 0.8;
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+}
+
+/* 텍스트 공통 */
 .section2 .container p {
     font-family: 'A2z', sans-serif;
-    font-size: 14px;
+    font-size: 13px;
     line-height: 1.55;
     color: #313131;
     font-weight: 700;
 }
-.section2 .container h5{
+
+.section2 .container h5 {
     font-family: 'A2z', sans-serif;
-    font-size: 14px;
-    font-weight: 900;
+    font-size: 13.5px;
+    font-weight: 800;
     color: #313131;
 }
-.section2 .container h6{
-    font-family: 'A2z', sans-serif;
-    font-size: 24px;
-    font-weight: 500;
-    color: #313131;
 
-}
-
-/* 1 기본 정보 */
-.section2 .info-row,
-.section2 .info-row2 {
+/* 1열 & 3열 내부 그룹 (라벨 위, 흰색 박스 아래) */
+.section2 .info-group {
     display: flex;
-    align-items: center;
-    margin-bottom: 20px;
+    flex-direction: column;
+    gap: 8px;
 }
-.section2 .info-row2 {
-    margin-bottom: 0;
-}
-.section2 .value-box.name-val,
-.section2 .value-box.birth {
-    text-align: center;
-    font-size: 17px;
-    font-weight: 700;
-    padding: 16px;
-}
-.section2 .value-box.edu {
-    text-align: center;
-    font-size: 12.5px;
-    padding: 15px 14px;
-}
-.section2 .info-row .img001{width: 100px;}
 
-/* 2 사용툴 */
+.section2 .value-box {
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 13px 16px;
+}
+
+/* 2열 사용툴 및 10px 슬림 게이지 바 */
 .section2 .section-title {
-    margin-bottom: 24px;
+    margin-bottom: 18px;
 }
-.section2 .tool-list{
-    background-color: #fff;
-    border-radius: 8px;    
-    padding: 22px 20px; 
+
+.section2 .tool-list {
+    flex: 1;
+    background-color: #ffffff;
+    border-radius: 6px;
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
+
 .section2 .tool-list li {
     display: flex;
     align-items: center;
-    gap: 16px;
-    margin-bottom: 22px;
+    gap: 18px;
 }
-.section2 .tool-list li:last-child {
-    margin-bottom: 0;
-}
+
 .section2 .tool-icon {
-    width: 40px;
-    height: 40px;
+    width: 36px;
+    height: 36px;
     object-fit: contain;
+    flex-shrink: 0;
 }
+
 .section2 .progress-bar {
     flex: 1;
-    height: 18px;
+    height: 10px;
     background-color: #e6e6e6;
+    overflow: hidden;
 }
-.section2 .progress-bar span {
+
+.section2 .progress-bar span.color {
     display: block;
     width: 0;
     height: 100%;
     background-color: #87c5eb;
-}
-
-/* 3 경력, 자격증, 교육사항, 작업 역량 */
-.section2 .detail-row {
-    display: flex;
-    align-items: flex-start;
-}
-.section2 .detail-row .label {
-    padding-top: 15px;
-}
-.section2 .capability-list {
-    flex: 1;
-}
-.section2 .cap-item {
-    margin-bottom: 14px;
-}
-.section2 .cap-item:last-child {
-    margin-bottom: 0;
-}
-.section2 .cap-title {
-    display: block;
-    font-size: 12.5px;
-    font-weight: 700;
-    color: #313131;
-    margin-bottom: 6px;
-}
-
-/* 4 희망 직무, 자기소개, 연락처 */
-.section2 .intro-section {
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    margin: 0;
-}
-.section2 .intro-section .label {
-    display: block;
-    margin-bottom: 10px;
-}
-.section2 .intro-box {
-    background-color: #fff;
-    border-radius: 8px;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-}
-.section2 .intro-box p {
-    font-family: 'A2z', sans-serif;
-    font-weight: 700;
-    margin-bottom: 16px;
-    line-height: 1.65;
-}
-.section2 .intro-box p:last-child {
-    margin-bottom: 0;
-}
-.section2 .contact-row {
-    align-items: center;
-}
-.section2 .contact-row .label {
-    padding-top: 0;
-}
-.section2 .value-box.contact p {
-    margin: 2px 0;
 }
 /*2섹션 끝---------------------*/
 
 
 /*섹션3 웹디&그래픽-------------------------*/
 .section3 .tab{
-    font-family: 'GangwonEducationHyunokSam', sans-serif;
-    font-size: 25px;
-    font-weight: 400;
-    color: #313131;
+    font-family: 'A2z', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    color: #ffffff;
 }
 .section3 .tabline {
     position: absolute;
@@ -388,14 +353,14 @@
     left: 0;
     width: 100%;
     height: 40px;
-    background-color: #FFFCA8;
+    background-color: #313131;
     z-index: 999;
 }
 
 .section3 .folder-tab {
     position: absolute;
     top: -20px;
-    left: 0;
+    left: 33%;
     height: 98px;
     display: flex;
     align-items: flex-end;
@@ -404,16 +369,17 @@
 
 .section3 .folder-tab .tab {
     position: relative;
+    width: 170px;
     height: 60px;
     padding: 0 38px 0 46px;
     display: flex;
     align-items: center;
     justify-content: center;
     
-    border-radius: 22px 22px 0 0;
+    border-radius: 10px 10px 0 0;
     border-bottom: none;
     
-    color: #333;
+    color: #ffffff;
     text-decoration: none;
     white-space: nowrap;
     
@@ -426,9 +392,9 @@
     padding-left: 38px;
 }
 
-.section3 .folder-tab .tab1 { background-color: #FF7262; z-index: 5; }
-.section3 .folder-tab .tab2 { background-color: #FFFCA8; z-index: 6; } 
-.section3 .folder-tab .tab3 { background-color: #ACE9EE; z-index: 4; }
+.section3 .folder-tab .tab1 { background-color: #4A4A4A; z-index: 5; }
+.section3 .folder-tab .tab2 { background-color: #313131; z-index: 6; } 
+.section3 .folder-tab .tab3 { background-color: #656565; z-index: 4; }
 
 /*  마우스 호버  */
 .section3 .folder-tab .tab:hover {
@@ -464,7 +430,7 @@
     height: fit-content;
     background-color: #f4f4f4;
     border: 1px solid #d9d9d9;
-    border-radius: 8px;
+    border-radius: 10px;
     padding: 26px 20px;
     box-sizing: border-box;
 }
@@ -502,7 +468,7 @@
     padding: 0 16px;
     background-color: #ffffff;
     border: 1px solid #d9d9d9;
-    border-radius: 6px;
+    border-radius: 10px;
 
     display: flex;
     justify-content: space-between;
@@ -579,26 +545,30 @@
 .section3 .thumb-tall2 { grid-column: 10 / 13; }
 
 .section3 .thumb-box.cardnews-collage {
-    background-color: transparent; 
+    flex: none;                       /* 기존 .thumb-box의 flex: 1 강제 늘림 해제 */
+    width: auto;
+    height: 300px;                    /* 이 픽셀 숫자만 줄이거나 키우면 5장이 비율 그대로 작아짐! */
+    aspect-ratio: 2 / 1;              /* 5장 정사각 퍼즐 비율(2:1) 완벽 고정 */
+    margin: auto;                  
+    padding: 0;
+    background-color: #ffffff;
+
     display: grid;
-    grid-template-columns: 2fr 1fr 1fr; 
-    grid-template-rows: 1fr 1fr;     
+    grid-template-columns: 2fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 8px;                     
 }
 
 .section3 .cardnews-collage .cn-main {
     grid-column: 1 / 2;
     grid-row: 1 / 3;
-    border-radius: 6px;
     overflow: hidden;
     background-color: #ffffff;
-    border: 1px solid #e2e2e2;
 }
 
 .section3 .cardnews-collage .cn-sub {
-    border-radius: 6px;
     overflow: hidden;
     background-color: #ffffff;
-    border: 1px solid #e2e2e2;
 }
 
 .section3 .cardnews-collage img {
@@ -651,6 +621,7 @@
     gap: 16px;
 }
 
+/* 왼쪽 열 (배너 3개 균등 분할) */
 .section3 .banner-col-left {
     flex: 1;
     display: flex;
@@ -658,69 +629,61 @@
     gap: 12px;
     min-height: 0;
 }
-.section3 .banner-col-left .banner-main  { flex: 1.7; } /* 핫도그 배너 */
-.section3 .banner-col-left .banner-strip { flex: 1; }   /* 하단 띠배너 2개 */
 
+.section3 .banner-col-left .work-card {
+    flex: 1; /* 기존 banner-main(1.7) 비율을 해제하고 3개 카드 모두 동일한 높이로 균등 배치 */
+}
+
+/* 오른쪽 열 (배너 4개 균등 분할) */
 .section3 .banner-col-right {
-    flex: 1.35;
+    flex: 1; /* 좌·우 열 가로 폭 비율도 1:1로 균형 맞춤 */
     display: flex;
     flex-direction: column;
     gap: 12px;
     min-height: 0;
 }
-.section3 .banner-col-right .banner-wide { flex: 1; }
 
+.section3 .banner-col-right .work-card {
+    flex: 1;
+}
+
+/* 배너 전용: 띠배너가 좌우로 시원하게 꽉 차도록 패딩 최적화 */
+.section3 .grid-banner .thumb-box {
+    padding: 10px 16px;
+}
+
+/* 오른쪽 2번째 카드 (텀블러 + 필기구 2개 나란히 배치) */
 .section3 .thumb-box.banner-duo {
-    background-color: transparent;
+    background-color: #F4F4F4;
     display: flex;
     gap: 10px;
 }
+
 .section3 .banner-duo .duo-item {
     flex: 1;
     height: 100%;
-    background-color: #ffffff;
-    border-radius: 6px;
+    background-color: #F4F4F4;
     overflow: hidden;
     display: flex;
     align-items: center;
     justify-content: center;
 }
+
 .section3 .banner-duo .duo-item img {
     width: 100%;
     height: 100%;
     object-fit: contain;
 }
 
-.section3 .grid-banner .work-right {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 10px;
-}
-.section3 .grid-banner .work-desc {
-    margin-bottom: 0;
-}
-.section3 .thumb-box.banner-trio {
-    background-color: transparent;
-    display: flex;
-    gap: 8px;
+/* 오른쪽 4개 카드 하단 푸터 높이 슬림화 (4단 배치 시 공간 확보) */
+.section3 .banner-col-right .work-card > .work-bottom,
+.section3 .banner-col-right .work-info {
+    padding: 7px 14px;
 }
 
-.section3 .banner-trio .trio-item {
-    flex: 1;
-    height: 100%;
-    background-color: #ffffff;
-    border-radius: 6px;
-    overflow: hidden;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-.section3 .banner-trio .trio-item img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
+.section3 .banner-col-right .used-tools img {
+    width: 24px;
+    height: 24px;
 }
 
 /* 팝업  */
@@ -729,12 +692,12 @@
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
 }
-
 .section3 .work-card {
-    background-color: #f4f4f4;
+    background-color: #F4F4F4;     
     border: 1px solid #d9d9d9;
-    border-radius: 8px;
-    padding: 12px;
+    border-radius: 10px;
+    padding: 0;
+    overflow: hidden;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -742,29 +705,59 @@
     min-height: 0;
 }
 
+/* 상단 작업물 이미지 영역 */
 .section3 .thumb-box {
     width: 100%;
     flex: 1;
     background-color: #ffffff;
-    border-radius: 6px;
+    padding: 16px;                 
+    box-sizing: border-box;
     overflow: hidden;
-    margin-bottom: 10px;
+    margin-bottom: 0;
     min-height: 0;
+    cursor: pointer;                /* 이미지 클릭 시 팝업 열림 표시 */
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .section3 .thumb-box img {
     width: 100%;
     height: 100%;
     object-fit: contain;
+    transition: transform 0.25s ease;
+}
+
+/* 이미지 호버 시 확대  */
+.section3 .thumb-box:hover img {
+    transform: scale(1.02);
+}
+
+.section3 .thumb-box,
+.section3 .thumb-box.cardnews-collage,
+.section3 .thumb-box.poster-duo,
+.section3 .thumb-box.banner-duo,
+.section3 .thumb-box.banner-trio,
+.section3 .cardnews-collage .cn-main,
+.section3 .cardnews-collage .cn-sub,
+.section3 .poster-duo .duo-item,
+.section3 .banner-duo .duo-item,
+.section3 .banner-trio .trio-item {
+    background-color: #F4F4F4;      
 }
 
 .section3 .work-desc {
-    font-family: 'A2z', sans-serif;
-    font-size: 11.5px;
-    font-weight: 700;
-    color: #313131;
-    text-align: right;
-    margin-bottom: 8px;
+    display: none;
+}
+
+.section3 .work-info {
+    background-color: #f4f4f4;
+    padding: 10px 14px;
+}
+
+.section3 .work-card > .work-bottom {
+    background-color: #f4f4f4;
+    padding: 10px 14px;
 }
 
 .section3 .work-bottom {
@@ -776,20 +769,21 @@
 .section3 .used-tools {
     display: flex;
     align-items: flex-end;
-    gap: 6px;
+    gap: 8px;
 }
 
 .section3 .used-tools img {
-    width: 30px;
-    height: 30px;
+    width: 28px;
+    height: 28px;
     object-fit: contain;
 }
 
 .section3 .used-tools span {
     font-family: 'A2z', sans-serif;
-    font-size: 10.5px;
+    font-size: 11px;
     font-weight: 600;
     color: #888;
+    line-height: 1;
 }
 
 .section3 .work-btn {
@@ -797,16 +791,17 @@
     font-size: 11px;
     font-weight: 700;
     color: #fff;
-    background-color: #62b6ea;
+    background-color: #3BA8F1;
     border: none;
     border-radius: 4px;
     padding: 5px 12px;
     cursor: pointer;
+    white-space: nowrap;
     transition: background-color 0.2s ease;
 }
 
 .section3 .work-btn:hover {
-    background-color: #429cd4;
+    background-color: #2691d9;
 }
 
 /*원본 이미지 팝업 */
@@ -911,10 +906,10 @@
 
 /*섹션4 웹디&퍼블------------------*/
 .section4 .tab{
-    font-family: 'GangwonEducationHyunokSam', sans-serif;
-    font-size: 25px;
-    font-weight: 400;
-    color: #313131;
+    font-family: 'A2z', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    color: #ffffff;
 }
 .section4 .tabline {
     position: absolute;
@@ -922,14 +917,14 @@
     left: 0;
     width: 100%;
     height: 40px;
-    background-color: #ACE9EE;
+    background-color: #313131;
     z-index: 999;
 }
 
 .section4 .folder-tab {
     position: absolute;
     top: -20px;
-    left: 0;
+    left: 33%;
     height: 98px;
     display: flex;
     align-items: flex-end;
@@ -938,16 +933,17 @@
 
 .section4 .folder-tab .tab {
     position: relative;
+    width: 170px;
     height: 60px;
     padding: 0 38px 0 46px;
     display: flex;
     align-items: center;
     justify-content: center;
     
-    border-radius: 22px 22px 0 0;
+    border-radius: 10px 10px 0 0;
     border-bottom: none;
     
-    color: #333;
+    color: #ffffff;
     text-decoration: none;
     white-space: nowrap;
     
@@ -960,9 +956,9 @@
     padding-left: 38px;
 }
 
-.section4 .folder-tab .tab1 { background-color: #FF7262; z-index: 4; }
-.section4 .folder-tab .tab2 { background-color: #FFFCA8; z-index: 5; } 
-.section4 .folder-tab .tab3 { background-color: #ACE9EE; z-index: 6; }
+.section4 .folder-tab .tab1 { background-color: #656565; z-index: 4; }
+.section4 .folder-tab .tab2 { background-color: #4A4A4A; z-index: 5; } 
+.section4 .folder-tab .tab3 { background-color: #313131; z-index: 6; }
 
 /*  마우스 호버  */
 .section4 .folder-tab .tab:hover {
@@ -995,7 +991,7 @@
     height: fit-content;
     background-color: #f4f4f4;
     border: 1px solid #d9d9d9;
-    border-radius: 8px;
+    border-radius: 10px;
     padding: 26px 20px;
     box-sizing: border-box;
 }
@@ -1099,24 +1095,23 @@
 .section4 .work-card.web-showcase {
     width: 100%;
     height: 100%;
-    background-color: #f4f4f4;
+    background-color: #F4F4F4;
     border: 1px solid #d9d9d9;
     border-radius: 8px;
-    padding: 18px;
+    padding: 24px 28px;
     display: flex;
-    flex-direction: row; /* 기존 세로 배치에서 좌·우 2단 분할로 변경 */
-    gap: 18px;
+    flex-direction: row;
+    gap: 20px;
     box-sizing: border-box;
 }
 
-/* 1. 좌측 정보 패널 */
+/* 1. 좌측 정보 패널 (타이틀 + 설명 + 버튼 + 사용툴) */
 .section4 .web-info-col {
-    width: 245px;
+    width: 250px;
     flex-shrink: 0;
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    padding: 6px 4px;
     box-sizing: border-box;
 }
 
@@ -1174,10 +1169,43 @@
     line-height: 1.5;
 }
 
+/* 좌측 하단 영역 : 바로가기 버튼(위) + 사용툴(아래) */
+.section4 .web-left-bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.section4 .work-btn {
+    font-family: 'A2z', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 4px;
+    padding: 5px 14px;
+    white-space: nowrap;
+    display: inline-block;
+    transition: opacity 0.2s ease;
+}
+
+.section4 .work-btn:hover {
+    opacity: 0.85;
+}
+
+.section4 .btn-coral {
+    background-color: #f27462;
+}
+
+.section4 .btn-blue {
+    background-color: #3BA8F1;
+}
+
 .section4 .used-tools {
     display: flex;
     align-items: flex-end;
-    gap: 6px;
+    gap: 8px;
 }
 
 .section4 .used-tools img {
@@ -1194,12 +1222,12 @@
     line-height: 1.2;
 }
 
-/* 2. 우측 비주얼 + 하단 액션 컬럼 */
+/* 2. 우측 목업 쇼케이스 영역 (흰색 박스 제거 + #F4F4F4 일체형) */
 .section4 .web-visual-col {
     flex: 1;
     display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+    align-items: center;
+    justify-content: center;
     min-width: 0;
     min-height: 0;
 }
@@ -1207,44 +1235,24 @@
 .section4 .showcase-visual {
     position: relative;
     width: 100%;
-    flex: 1;
-    background-color: #ffffff;
-    border-radius: 6px;
-    overflow: hidden;
-    margin-bottom: 12px;
-    min-height: 0;
-}
-
-/* 우측 배경 웹 이미지 (줄어든 비주얼 박스에 맞춘 비율) */
-.section4 .visual-bg {
-    position: absolute;
-    top: 16px;
-    right: 24px;
-    width: 54%;
-    height: calc(100% - 32px);
-    z-index: 1;
-    border: 1px solid #e0e0e0;
-    border-radius: 4px;
-    overflow: hidden;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-    box-sizing: border-box;
-}
-
-.section4 .visual-bg img {
-    width: 100%;
     height: 100%;
-    object-fit: cover;
-    object-position: top center;
+    background-color: transparent; /* 흰색 배경 제거 */
+    margin-bottom: 0;
 }
 
-/* 좌측 데스크톱 모니터 목업 */
+/* 기존 뒤쪽 크롭 배경 이미지는 숨김 처리 */
+.section4 .visual-bg {
+    display: none;
+}
+
+/* 대형 데스크톱 모니터 목업 */
 .section4 .mockup-pc {
     position: absolute;
-    left: 28px;
-    top: 54%;
-    transform: translateY(-50%);
-    width: 56%;
-    max-height: 86%;
+    left: 44%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 78%;
+    max-height: 88%;
     z-index: 2;
     display: flex;
     align-items: center;
@@ -1256,20 +1264,28 @@
     height: auto;
     max-height: 100%;
     object-fit: contain;
-    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.18));
+    filter: drop-shadow(0 14px 26px rgba(0, 0, 0, 0.16));
 }
 
-/* 스마트폰 모바일 목업 */
+/* 스마트폰 모바일 목업 (모니터 우측 하단 겹침) */
 .section4 .mockup-mo {
     position: absolute;
-    left: 50%;
-    bottom: 22px;
-    width: 14%;
-    max-height: 58%;
+    right: 6%;
+    bottom: 8%;
+    width: 19%;
+    max-height: 62%;
     z-index: 3;
     display: flex;
     align-items: flex-end;
     justify-content: center;
+}
+
+/* 태블릿 목업 전용 클래스 (두 번째 시안 ARITZIA 등 태블릿 크기 비율) */
+.section4 .mockup-mo.is-tablet {
+    right: 2%;
+    bottom: 6%;
+    width: 36%;
+    max-height: 76%;
 }
 
 .section4 .mockup-mo img {
@@ -1277,47 +1293,7 @@
     height: auto;
     max-height: 100%;
     object-fit: contain;
-    filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.25));
-}
-
-/* 우측 하단 설명 + 바로가기 버튼 */
-.section4 .web-action {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-end;
-    gap: 6px;
-    flex-shrink: 0;
-}
-
-.section4 .web-action .work-desc {
-    font-family: 'A2z', sans-serif;
-    font-size: 11px;
-    font-weight: 700;
-    color: #313131;
-}
-
-.section4 .work-btn {
-    font-family: 'A2z', sans-serif;
-    font-size: 11px;
-    font-weight: 700;
-    color: #ffffff;
-    text-decoration: none;
-    border-radius: 4px;
-    padding: 5px 14px;
-    white-space: nowrap;
-    transition: opacity 0.2s ease;
-}
-
-.section4 .work-btn:hover {
-    opacity: 0.85;
-}
-
-.section4 .btn-coral {
-    background-color: #f27462;
-}
-
-.section4 .btn-blue {
-    background-color: #3BA8F1;
+    filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.22));
 }
 /*4섹션 끝---------------------*/
 
@@ -1331,12 +1307,13 @@
 
 .section5 .thanks-msg {
     position: absolute;
-    top: 50px;
+    top: 100px;
     left: 100px;
-    font-family: 'GangwonEducationHyunokSam', sans-serif;
-    font-size: 120px;
+    font-family: 'A2z', sans-serif;
+    font-weight: 800;
+    font-size: 80px;
     line-height: 1.2;
-    color: #977433;
+    color: #313131;
     opacity: 0.7;
     mix-blend-mode: multiply;
 }
@@ -1345,25 +1322,26 @@
     position: absolute;
     bottom: 90px;
     left: 100px;
-    color: #977433;
+    color: #313131;
     opacity: 0.7;
     mix-blend-mode: multiply;
 }
 
 .section5 .made-title {
-    font-family: 'GangwonEducationHyunokSam', sans-serif;
-    font-size: 45px;
-    font-weight: 400;
+    font-family: 'A2z', sans-serif;
+    font-size: 38px;
+    font-weight: 800;
     line-height: 1.2;
-    color: #977433;
+    color: #313131;
     margin-bottom: 10px;
 }
 
 .section5 .made-tools {
-    font-family: "Indie Flower", cursive;
+    font-family: 'A2z', sans-serif;
     font-size: 28px;
+    font-weight: 700;
     line-height: 1.4;
-    color: #977433;
+    color: #313131;
 }
 .section5 .made-title.font-title {
     margin-top: 28px; 
@@ -1374,57 +1352,42 @@
     font-size: 16px;
     font-weight: 600;
     line-height: 1.6;
-    color: #977433;
+    color: #313131;
 }
 .section5 .made-fonts {
     line-height: 1.6;
-    color: #977433;
+    color: #313131;
 }
 
-/* 1. 눈누 - A2Z 적용 */
 .section5 .made-fonts .font-a2z {
     font-family: 'A2z', sans-serif;
     font-size: 16px;
     font-weight: 600;
 }
 
-/* 2. 눈누 - 강원교육현옥샘체 적용 */
-.section5 .made-fonts .font-gangwon {
-    font-family: 'GangwonEducationHyunokSam', sans-serif;
-    font-size: 26px;
-    bottom: -5px;
-    font-weight: 500;
-}
-
-/* 3. google fonts - Indie Flower 적용 */
-.section5 .made-fonts .font-indie {
-    font-family: "Indie Flower", cursive;
-    font-size: 20px;
-    font-weight: 500;
-}
 
 .section5 .contact-info {
+    font-family: 'A2z', sans-serif;
+    font-weight: 600;
     position: absolute;
-    bottom: 90px;
+    bottom: 70px;
     right: 100px;
     text-align: right;
-    color: #977433;
+    color: #313131;
     opacity: 0.7;
     mix-blend-mode: multiply;
 }
 
 .section5 .contact-info .phone {
-    font-family: "Indie Flower", cursive;
-    font-size: 65px;
+    font-size: 75px;
     line-height: 1.1;
-    color: #977433;
+    color: #313131;
     margin-bottom: 8px;
 }
 
 .section5 .contact-info .email {
-    font-family: "Indie Flower", cursive;
-    font-size: 26px;
+    font-size: 28px;
     line-height: 1.3;
-    color: #977433;
+    color: #313131;
 }
 /*5섹션 끝---------------------*/

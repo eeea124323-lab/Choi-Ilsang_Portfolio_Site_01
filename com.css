@@ -1,6 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
 @font-face {font-family: 'GangwonEducationHyunokSam';src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2201-2@1.0/GangwonEduHyeonokT_OTFMediumA.woff') format('woff');}
 @font-face {font-family: 'A2z';src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2601-6@1.0/에이투지체-1Thin.woff2') format('woff2');}
+@font-face {font-family: 'A2z8';src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2601-6@1.0/에이투지체-8ExtraBold.woff2') format('woff2');
+}
+
+
 
 *{position: relative;padding: 0;margin: 0;}
 img{display: block;}
@@ -9,6 +13,7 @@ body {
     min-width: 1440px;
     overflow-x: auto; 
 }
+
 a{
     display: inline-flex;
     color: inherit;
@@ -53,6 +58,8 @@ p{font-size: 14px;line-height: 24px;color: #313131;}
     mix-blend-mode: multiply;
     font-family: "Indie Flower", cursive;
 }
+
+
 
 
 /*탑버튼*/
